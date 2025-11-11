@@ -1,2 +1,2 @@
 # Tic-Tac-Toe
-A basic made with HTML CSS JAVASCRIPT
+A basic game made with HTML CSS JAVASCRIPT
